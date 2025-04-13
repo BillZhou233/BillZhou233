@@ -1,3 +1,5 @@
+_Profile Picture by [114_usamaro](https://safebooru.donmai.us/posts/8454455?q=chiccha_na_watashi_%28synthesizer_v%29+) / Update on 202504_
+
 __小天使请安！这里是冰糖酱（a.k.a BillZhou233）~__
 
 - 大概是非常非常单纯可爱善良的当代互联网小天使（自称）。
