@@ -1,4 +1,4 @@
-_Profile Picture by [114_usamaro](https://safebooru.donmai.us/posts/8454455?q=chiccha_na_watashi_%28synthesizer_v%29+) / Update on 202504_
+_Profile Picture by [望月よもぎ](https://x.com/motimotica/status/1961369483228189052) / Update on 202510_
 
 __小天使请安！这里是冰糖酱（a.k.a BillZhou233）~__
 
