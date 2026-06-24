@@ -1,6 +1,6 @@
 _Profile Picture by [望月よもぎ](https://x.com/motimotica/status/1961369483228189052) / Update on 202510_
 
-__小天使请安！这里是 BillZhou233✨__
+__小天使请安！这里是 雨ノ宮 あめ a.k.a. BillZhou233✨__
 
 - 你也可以叫我小柚子 or 冰糖酱（目前个人 prefer 前者）。
 - 从算法竞赛开始接触代码，对泛计算机的很多领域都略微了解但不多。
@@ -20,6 +20,10 @@ __小天使请安！这里是 BillZhou233✨__
 ---
 
 Whenever you want, the world is __bright__.
+
+---
+
+OpenPGP: [0xB2400DD49E7E3352](https://keys.openpgp.org/vks/v1/by-fingerprint/08A5F92240A663CBAC4CCE10B2400DD49E7E3352)
 
 <!--
 **BillZhou233/BillZhou233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
