@@ -23,7 +23,7 @@ Whenever you want, the world is __bright__.
 
 ---
 
-OpenPGP: [0xB2400DD49E7E3352](https://keys.openpgp.org/vks/v1/by-fingerprint/08A5F92240A663CBAC4CCE10B2400DD49E7E3352)
+OpenPGP: [0x7A8A590D04263A0A](https://keys.openpgp.org/vks/v1/by-fingerprint/133705CFA146E71103A827BF7A8A590D04263A0A) / Update on 202612
 
 <!--
 **BillZhou233/BillZhou233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
